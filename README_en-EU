@@ -1,0 +1,120 @@
+ 📊 Financial & Operational Monitoring Dashboard
+
+An interactive dashboard designed to simulate real-world monitoring of financial transactions and system operations — enabling risk detection and data-driven decision-making.
+
+---```markdown id="lqhx8l"
+🇧🇷 Versão em português: [README_pt-br.md](./README_pt-br.md)
+
+## Demo
+https://monitoring-dashboard-914a.onrender.com
+
+## 🚀 Overview
+
+This project demonstrates how data analytics can be applied to monitor both operational issues and financial performance in a business environment.
+
+It provides:
+
+- Real-time-like monitoring of transactions and system errors  
+- Risk classification and prioritization  
+- KPI tracking for decision-making  
+- Interactive filtering (date range and context)
+
+---
+
+## 🎯 Business Problem
+
+Companies often struggle with:
+
+- Identifying high-risk transactions  
+- Monitoring system failures in real time  
+- Prioritizing issues based on impact  
+- Making fast, data-driven decisions  
+
+This dashboard addresses these challenges by transforming raw data into actionable insights.
+
+---
+
+## 💡 Solution
+
+The dashboard allows users to switch between:
+
+### 🔹 Financial Monitoring
+- Transaction volume over time  
+- Risk distribution (Low / Medium / High)  
+- Top revenue-generating categories  
+
+### 🔹 Operational Monitoring
+- Error trends over time  
+- Severity distribution  
+- Top modules with most failures  
+
+---
+
+## 📊 Key Features
+
+- Interactive dashboard built with Dash  
+- KPI cards for quick insights  
+- Date range filtering  
+- Sidebar navigation (BI-style layout)  
+- Ranking analysis (Top 5 categories/modules)  
+
+---
+
+## 🧩 Project Structure
+monitoring-dashboard/
+│
+├── data/
+│ ├── system_errors.csv
+│ └── financial_transactions.csv
+│
+├── src/
+│ ├── generate_system_data.py
+│ ├── generate_financial_data.py
+│ └── app.py
+│
+├── requirements.txt
+└── README.md
+
+---
+
+## ⚙️ Technologies
+
+- Python  
+- Pandas  
+- Plotly  
+- Dash  
+- Faker  
+
+---
+
+## ▶️ How to Run
+
+```bash
+1. pip install -r requirements.txt
+2. python src/generate_system_data.py
+3. python src/generate_financial_data.py
+4. python src/app.py
+
+5. Then open:
+
+http://127.0.0.1:8050/
+
+📈 Business Impact
+
+This project simulates a real analytics tool capable of:
+
+Detecting high-risk transactions
+Identifying operational bottlenecks
+Supporting strategic decision-making
+Prioritizing actions based on data
+
+🔮 Future Improvements
+Real-time data streaming
+Anomaly detection models
+Cloud deployment
+Advanced filters and segmentation
+
+👤 Author
+
+Gabriel Schmidel
+Data Analyst focused on business insights and decision-making.
